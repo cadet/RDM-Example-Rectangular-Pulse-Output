@@ -1,0 +1,14 @@
+{
+  "output_repo_commit_message": "Rectangular Pulse Example; ",
+  "output_repo_branch": "2026-11-26_12-32-09_main_db62a7e",
+  "output_repo_commit_hash": "10ff06e160f56746415ef040140279e0511e0481",
+  "project_repo_branch": "main",
+  "project_repo_commit_hash": "db62a7e21185c9863dd7cfd917cbe9b4f7d69082",
+  "project_repo_directory_name": "RDM-Example-Rectangular-Pulse",
+  "project_repo_remotes": [
+    "git@github.com:cadet/RDM-Example-Rectangular-Pulse.git"
+  ],
+  "python_sys_args": "['main.py']",
+  "tags": "",
+  "options_hash": "f5ywb884bh4krchb69pytjjbzrranvww"
+}
